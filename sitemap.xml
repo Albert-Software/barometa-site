@@ -1,9 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://albert-software.github.io/barometa-site/</loc></url>
-  <url><loc>https://albert-software.github.io/barometa-site/indir/</loc></url>
-  <url><loc>https://albert-software.github.io/barometa-site/destek/</loc></url>
-  <url><loc>https://albert-software.github.io/barometa-site/gizlilik/</loc></url>
-  <url><loc>https://albert-software.github.io/barometa-site/kosullar/</loc></url>
-  <url><loc>https://albert-software.github.io/barometa-site/hesap-silme/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://albert-software.github.io/barometa-site/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://albert-software.github.io/barometa-site/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://albert-software.github.io/barometa-site/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albert-software.github.io/barometa-site/"/>
+  </url>
+  <url>
+    <loc>https://albert-software.github.io/barometa-site/download/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://albert-software.github.io/barometa-site/download/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://albert-software.github.io/barometa-site/tr/download/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albert-software.github.io/barometa-site/download/"/>
+  </url>
+  <url>
+    <loc>https://albert-software.github.io/barometa-site/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://albert-software.github.io/barometa-site/support/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://albert-software.github.io/barometa-site/tr/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albert-software.github.io/barometa-site/support/"/>
+  </url>
+  <url>
+    <loc>https://albert-software.github.io/barometa-site/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://albert-software.github.io/barometa-site/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://albert-software.github.io/barometa-site/tr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albert-software.github.io/barometa-site/privacy/"/>
+  </url>
+  <url>
+    <loc>https://albert-software.github.io/barometa-site/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://albert-software.github.io/barometa-site/terms/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://albert-software.github.io/barometa-site/tr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albert-software.github.io/barometa-site/terms/"/>
+  </url>
+  <url>
+    <loc>https://albert-software.github.io/barometa-site/delete-account/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://albert-software.github.io/barometa-site/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://albert-software.github.io/barometa-site/tr/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albert-software.github.io/barometa-site/delete-account/"/>
+  </url>
+  <url>
+    <loc>https://albert-software.github.io/barometa-site/tr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://albert-software.github.io/barometa-site/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://albert-software.github.io/barometa-site/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albert-software.github.io/barometa-site/"/>
+  </url>
+  <url>
+    <loc>https://albert-software.github.io/barometa-site/tr/download/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://albert-software.github.io/barometa-site/download/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://albert-software.github.io/barometa-site/tr/download/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albert-software.github.io/barometa-site/download/"/>
+  </url>
+  <url>
+    <loc>https://albert-software.github.io/barometa-site/tr/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://albert-software.github.io/barometa-site/support/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://albert-software.github.io/barometa-site/tr/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albert-software.github.io/barometa-site/support/"/>
+  </url>
+  <url>
+    <loc>https://albert-software.github.io/barometa-site/tr/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://albert-software.github.io/barometa-site/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://albert-software.github.io/barometa-site/tr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albert-software.github.io/barometa-site/privacy/"/>
+  </url>
+  <url>
+    <loc>https://albert-software.github.io/barometa-site/tr/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://albert-software.github.io/barometa-site/terms/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://albert-software.github.io/barometa-site/tr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albert-software.github.io/barometa-site/terms/"/>
+  </url>
+  <url>
+    <loc>https://albert-software.github.io/barometa-site/tr/delete-account/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://albert-software.github.io/barometa-site/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://albert-software.github.io/barometa-site/tr/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albert-software.github.io/barometa-site/delete-account/"/>
+  </url>
 </urlset>
