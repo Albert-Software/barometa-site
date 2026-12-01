@@ -87,14 +87,15 @@
 
     <h2 id="data">2. What data we process</h2>
     <div class="rows">
-      <div><strong>Health records</strong><span>Attack times, pain level, medicines and how well they worked, and notes. Stored on your phone; if backed up, only as an end-to-end encrypted copy.</span></div>
-      <div><strong>Approximate location</strong><span>Only to look up the barometric pressure, and only if you allow it. Your exact location is never collected, and no location history is kept.</span></div>
+      <div><strong>Health records</strong><span>Attack times, pain level, where it hurt (head map), how it felt, symptoms including aura, what you noted before an attack, what helped or made it worse, medicines and how well they worked, notes, the answers to the evening question (whether you had a headache, sleep, stress, menstrual period, water, meals and alcohol) and the questions you tick for your doctor. Stored on your phone; if backed up, only as an end-to-end encrypted copy that we cannot read. Answering the menstrual period question is optional and can be switched off.</span></div>
+      <div><strong>Approximate location</strong><span>Only to look up the barometric pressure, and only if you allow it. Your exact location is never collected, and no location history is kept. If you turn on Plus pressure alerts, the same rounded location (about 10 km), your time zone, the level and time you chose and your app language are kept on our server, so alerts can reach you while the app is closed; turning alerts off, revoking location access or the end of Plus deletes them.</span></div>
       <div><strong>Account information</strong><span>If you sign in with Apple or Google, the ID and email address that service provides. If you do not sign in, only a random device ID.</span></div>
       <div><strong>Notification address</strong><span>If you allow notifications, your phone's notification address, so we can deliver them to you.</span></div>
       <div><strong>Support messages</strong><span>What you write to us, plus your phone model, iOS version and app version, added to help solve the problem. No health records are attached.</span></div>
       <div><strong>Crash reports</strong><span>If the app crashes, a technical report (error details, phone model, iOS and app version). It is not linked to your account and contains no health records, names or email addresses.</span></div>
       <div><strong>Country and region</strong><span>When the app talks to our server, we look up the country and province or state of your connection’s IP address in a database on our own server and keep only those two, with your random ID, to see where Barometa is used. The IP address itself is not stored, and this is never your precise location.</span></div>
-      <div><strong>Usage statistics</strong><span>Which screens are opened and a few anonymous events (for example, that an attack was started or the Plus offer was viewed), under a random ID. No health records, names, email addresses or location.</span></div>
+      <div><strong>Subscription status</strong><span>If you subscribe to Plus, the date your current Plus period ends and your anonymous RevenueCat customer ID, kept with your random ID so renewals and cancellations reach us even while the app is closed (RevenueCat notifies our server). Payment details stay with Apple; we never see them.</span></div>
+      <div><strong>Usage statistics</strong><span>Which screens are opened (the screen type only, never which record) and a few anonymous events (for example, that an attack was started, a breathing session finished or the Plus offer was viewed), under a random ID. No health records, answers, medicine names, names, email addresses or location.</span></div>
     </div>
 
     <h2 id="basis">3. Why, and on what legal basis</h2>
@@ -112,7 +113,7 @@
     </ul>
 
     <h2 id="retention">5. How long we keep it</h2>
-    <p>For as long as your account exists. If you delete your account, everything on our server is deleted right away. If you delete the app and then choose "Start fresh", the old encrypted copy is kept for 30 days and then deleted. Crash reports are not linked to your account; Sentry deletes them automatically after at most 90 days. Usage statistics are not linked to your account either and are kept for at most one year.</p>
+    <p>For as long as your account exists. If you delete your account, everything on our server is deleted right away. If you delete the app and then choose "Start fresh", the old encrypted copy is kept for 30 days and then deleted. If you never signed in and do not open Barometa for 12 months, your encrypted backup and everything linked to your random ID are deleted from our server; the records on your phone are not affected. Crash reports are not linked to your account; Sentry deletes them automatically after at most 90 days. Usage statistics are not linked to your account either and are kept for at most one year.</p>
 
     <h2 id="rights">6. Your rights (KVKK Article 11)</h2>
     <p>Under the Turkish Personal Data Protection Law (KVKK), you have the right to learn whether your data is processed, to ask for it to be corrected or deleted, to object, and to claim compensation if you have suffered harm. You can send your request by email, and we will reply within 30 days at the latest.</p>
